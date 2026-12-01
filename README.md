@@ -1,8 +1,31 @@
-# GLUG FET-JU website
+<div align="center">
 
-The website of **GLUG FET-JU** — the GNU/Linux Users Group at the Faculty of Engineering & Technology, Jain University.
+# GLUG FET-JU
 
-Built with [Astro](https://astro.build). Static, fast, no database: every event, team member and resource is a plain text file in this repo. Licensed under the **GPL-3.0**.
+**The website of the GNU/Linux Users Group at the Faculty of Engineering & Technology, Jain University.**
+
+[**Visit the site**](https://computertech99.github.io/glug-website/)
+
+![Astro](https://img.shields.io/badge/Astro-7-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tested with Playwright](https://img.shields.io/badge/tested%20with-Vitest%20%2B%20Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Lighthouse CI](https://img.shields.io/badge/Lighthouse-CI-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
+![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)
+
+</div>
+
+Static, fast and database-free: every event, team member and resource is a plain text file in this repo,
+so anyone in the club can update the site with a single commit. Built with [Astro](https://astro.build)
+and licensed under the **GPL-3.0**.
+
+**Highlights**
+
+- Events move from "Upcoming" to "Past" automatically, with a nightly rebuild
+- Content is validated at build time, so a typo fails the build instead of breaking the site
+- Event pages with posters, registration links and photo galleries
+- Team, alumni, learning resources and a history timeline
+- CI runs type and content checks, unit tests, browser tests and Lighthouse on every push
 
 ---
 
